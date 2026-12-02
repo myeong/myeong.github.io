@@ -19,6 +19,45 @@
   body: "<p>Firefighters respond to various types of emergencies in high-risk, dynamic environments. Due to the uncertainty and time-sensitivity of incidents, firefighters often engage in pre-incident planning (or pre-planning) before an emergency occurs. However, the literature on the planning practices of emergency responders tends to focus on either emergency preparedness or formal planning. Routine pre-incident planning work, which we detail in our paper, comprises nuanced and informal practices exercised to make formal plans more effective and situated. Based on our ethnographic observations of street drills, neighborhood laps, and post-incident assessments in a large suburban fire department, we identify three components of pre-incident planning work: spatial familiarization, risk identification and assessment, and supporting shared awareness among teams. This study provides empirical evidence that planning not only precedes emergency response but also entails ongoing, routine work before an incident to collaboratively assemble, maintain, and review infrastructures critical for response efforts.</p><p>*Myeong Lee is the corresponding author.</p>"
   citation: "Siraj, H., Pine, K. H., Chen, Y., &amp; Lee, M. (In press). Planning Beyond Plans: Firefighters' Pre-Incident Planning as Ongoing Collaborative Work. <em>Proceedings of the ACM on Human-Computer Interaction (PACMHCI)</em>, 11(1), Article GROUP25. ACM. <a href='https://doi.org/10.1145/3859411'>https://doi.org/10.1145/3859411</a>"
 - year: 2026
+  title: 'Information Awareness, Access, and Socioeconomic Deprivation: A Cross-Jurisdictional
+    Study of Local Health Information'
+  slug: information-awareness-access-and-socioeconomic-deprivation-a
+  authors: Sanghee Oh, Myeong Lee, Jongwook Lee
+  venue: "Aslib Journal of Information Management (AJIM). 78(6). pp. 2063-2082. Emerald."
+  publication_type: Full Paper
+  thumbnail: "/assets/images/publications/aslib.png"
+  body: '<p align="left"><strong>Purpose</strong>: This study investigated the relationship
+    among information awareness, access, and socioeconomic deprivation in the context
+    of local health information. Drawing on theories of information poverty and the
+    digital divide, this study examined how socio-economic deprivation influences
+    individuals’ ability to become aware of and access local health information.</p>
+    <p align="left"><strong>Methodology:</strong> Using survey data from three jurisdictions
+    in South Korea’s Seoul Metropolitan Area, this study examined how socio-economic
+    factors influence information awareness and access at both the macro level (jurisdiction)
+    and the micro level (individual).</p> <p align="left"><strong>Findings:</strong>
+    The findings revealed significant differences in information awareness and access
+    across jurisdictions with varying levels of socio-economic deprivation. Participants
+    from areas with lower socioeconomic deprivation reported greater confidence in
+    their ability to access and evaluate health information. At an individual level,
+    socio-economic deprivation negatively affected information awareness and access.
+    Information awareness was shown to mediate the effects of socio-economic deprivation
+    on information access, although the degree of mediation varied across different
+    dimensions of information access, such as physical, intellectual, and social access.</p>
+    <p align="left"><strong>Originality:</strong> The study contributes to the literature
+    focused on digital divide, information poverty, and local information landscapes
+    by studying information awareness as a mediator in shaping information access.
+    The findings of this study can guide health information service providers and
+    system designers in developing customized strategies that cater to the unique
+    needs of various communities and socio-economic groups.</p> <p align="left">*
+    Myeong Lee is the corresponding author.</p> <p align="left">* This study was supported
+    by the Samsung Research Fund of Sungkyunkwan University (2022). Ethical concerns
+    regarding the survey protocols and processes were approved by the Institutional
+    Review Board (IRB) of the first author’s institution (IRB #SKKU 2023-10-013).</p>'
+  external_link: https://doi.org/10.1108/AJIM-11-2024-0863
+  citation: 'Oh, S., Lee, M., & Lee, J. (2026). Information Awareness, Access,
+    and Socioeconomic Deprivation: A Cross-Jurisdictional Study of Local Health Information.
+    <em>Aslib Journal of Information Management (AJIM)</em>, 78(6), 2063-2082. Emerald. <a href="https://doi.org/10.1108/AJIM-11-2024-0863">https://doi.org/10.1108/AJIM-11-2024-0863</a>'
+- year: 2026
   title: "Co-Designing Quality Measures for Mobile Integrated Health & Community Paramedicine Programs for Older Adults"
   slug: co-designing-quality-measures-for-mobile-integrated-health-community
   authors: Myeong Lee, Rachel Warren, Hiba Siraj, Yunan Chen, Zainab Shamim, G. Mauricio Mejia, Ruchita Mandhre, Kathleen H. Pine
@@ -422,45 +461,6 @@
     LLM-based Framework for Information Sources for Disability Services. <em>Proceedings
     of the Association for Information Science and Technology (ASIST ''25)</em>, 62(1).
     pp. 915-919. Wiley. Nov. 14-18. Washington D.C. <a href="https://doi.org/10.1002/pra2.1313">https://doi.org/10.1002/pra2.1313</a>'
-- year: 2025
-  title: 'Information Awareness, Access, and Socioeconomic Deprivation: A Cross-Jurisdictional
-    Study of Local Health Information'
-  slug: information-awareness-access-and-socioeconomic-deprivation-a
-  authors: Sanghee Oh, Myeong Lee, Jongwook Lee
-  venue: "[in press] Aslib Journal of Information Management"
-  publication_type: Full Paper
-  thumbnail: "/assets/images/publications/aslib.png"
-  body: '<p align="left"><strong>Purpose</strong>: This study investigated the relationship
-    among information awareness, access, and socioeconomic deprivation in the context
-    of local health information. Drawing on theories of information poverty and the
-    digital divide, this study examined how socio-economic deprivation influences
-    individuals’ ability to become aware of and access local health information.</p>
-    <p align="left"><strong>Methodology:</strong> Using survey data from three jurisdictions
-    in South Korea’s Seoul Metropolitan Area, this study examined how socio-economic
-    factors influence information awareness and access at both the macro level (jurisdiction)
-    and the micro level (individual).</p> <p align="left"><strong>Findings:</strong>
-    The findings revealed significant differences in information awareness and access
-    across jurisdictions with varying levels of socio-economic deprivation. Participants
-    from areas with lower socioeconomic deprivation reported greater confidence in
-    their ability to access and evaluate health information. At an individual level,
-    socio-economic deprivation negatively affected information awareness and access.
-    Information awareness was shown to mediate the effects of socio-economic deprivation
-    on information access, although the degree of mediation varied across different
-    dimensions of information access, such as physical, intellectual, and social access.</p>
-    <p align="left"><strong>Originality:</strong> The study contributes to the literature
-    focused on digital divide, information poverty, and local information landscapes
-    by studying information awareness as a mediator in shaping information access.
-    The findings of this study can guide health information service providers and
-    system designers in developing customized strategies that cater to the unique
-    needs of various communities and socio-economic groups.</p> <p align="left">*
-    Myeong Lee is the corresponding author.</p> <p align="left">* This study was supported
-    by the Samsung Research Fund of Sungkyunkwan University (2022). Ethical concerns
-    regarding the survey protocols and processes were approved by the Institutional
-    Review Board (IRB) of the first author’s institution (IRB #SKKU 2023-10-013).</p>'
-  external_link: https://doi.org/10.1108/AJIM-11-2024-0863
-  citation: 'Oh, S., Lee, M., & Lee, J. (in press). Information Awareness, Access,
-    and Socioeconomic Deprivation: A Cross-Jurisdictional Study of Local Health Information.
-    <em>Aslib Journal of Information Management</em>. <a href="https://doi.org/10.1108/AJIM-11-2024-0863">https://doi.org/10.1108/AJIM-11-2024-0863</a>'
 - year: 2025
   title: Mapping Risk Work and Designing Technologies to Support it in CSCW Research
   slug: mapping-risk-work-and-designing-technologies-to-support-it-in-cscw-research
